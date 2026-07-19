@@ -9,6 +9,11 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
+    "@solana/web3.js": "^1.95.8",
+    "bs58": "^6.0.0",
     "fs": "^0.0.1-security"
+  },
+  "overrides": {
+    "uuid": "9.0.1"
   }
 }
