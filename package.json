@@ -9,6 +9,7 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
+    "@realms-today/spl-governance": "^0.3.33",
     "@solana/web3.js": "^1.95.8",
     "bs58": "^6.0.0",
     "fs": "^0.0.1-security"
